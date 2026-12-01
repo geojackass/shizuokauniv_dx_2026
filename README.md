@@ -3,16 +3,16 @@
 ![top_image](docs/img/pp1.png "vol4_top")
 ![top_image](docs/img/pp47.png "vol5_top")
 ### 資料は下記URLからご覧ください
-- 第4回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/
-- 第4回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/102
-- 第5回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/46
-- 第5回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/122
-- 第4回講義(gitclone) /docs/静岡大学20251029講義資料.pdf
-- 第4回講義エピローグ /docs/静岡大学20251029講義資料エピローグ.pdf
-- 第5回講義(gitclone) /docs/静岡大学20251105講義資料.pdf
-- 第5回講義エピローグ /docs/静岡大学20251105講義資料エピローグ.pdf
+- 第1回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/
+- 第1回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/102
+- 第2回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/46
+- 第2回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/122
+- 第1回講義(gitclone) /docs/静岡大学20251029講義資料.pdf
+- 第1回講義エピローグ /docs/静岡大学20251029講義資料エピローグ.pdf
+- 第2回講義(gitclone) /docs/静岡大学20251105講義資料.pdf
+- 第2回講義エピローグ /docs/静岡大学20251105講義資料エピローグ.pdf
 
-- 第4回はR，第5回はpythonとQGISを使用します．Dockerで環境を構築する場合は，pythonとRの必要ライブラリが使用可能となります．
+- 第1回はR，第2回はpythonとQGISを使用します．Dockerで環境を構築する場合は，pythonとRの必要ライブラリが使用可能となります．
 - https://hub.docker.com/r/geojackass/orihime
 
 orihime:sweet_melodyのbuildはDokcerfileを参照してください．上述の通りにdockerhubでhostされていますので，buildでもpullでも使用可能です．
