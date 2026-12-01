@@ -1,12 +1,12 @@
-# 静岡大学大学院　情報学専攻 「DX実践論」2025
+# 静岡大学大学院　情報学専攻 「DX実践論」2026
 
 ![top_image](docs/img/pp1.png "vol4_top")
 ![top_image](docs/img/pp47.png "vol5_top")
 ### 資料は下記URLからご覧ください
-- 第1回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/
-- 第1回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/102
-- 第2回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/46
-- 第2回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2025/#/122
+- 第1回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2026/
+- 第1回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2026/#/102
+- 第2回講義(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2026/#/46
+- 第2回講義エピローグ(GithubPages) https://geojackass.github.io/shizuokauniv_dx_2026/#/122
 - 第1回講義(gitclone) /docs/静岡大学20251029講義資料.pdf
 - 第1回講義エピローグ /docs/静岡大学20251029講義資料エピローグ.pdf
 - 第2回講義(gitclone) /docs/静岡大学20251105講義資料.pdf
